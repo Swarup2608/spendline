@@ -1,8 +1,14 @@
-
 {
   "name": "@spendline/worker",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": {}
+  "scripts": {
+    "dev": "tsx watch src/server.ts"
+  },
+
+  "dependencies": {
+    "bullmq": "^6.7.10",
+    "ioredis": "^6.1.0"
+  }
 }
